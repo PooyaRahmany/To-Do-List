@@ -1,0 +1,233 @@
+* {
+  font-family: Roboto;
+}
+body {
+  background: #f0fbff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.parent__todolist {
+  background: #b4e2f9;
+  padding: 20px;
+  border-radius: 4px;
+}
+.Input__section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1px;
+}
+.Input__el {
+  width: 900px;
+  font-size: 1.5rem;
+  padding: 7px 10px;
+  border-radius: 10px 0 0 10px;
+  border: none;
+  outline: none;
+  background-color: #fff;
+  margin-right: none;
+}
+.Input__section button {
+  font-size: 1.5rem;
+  padding: 7px 20px;
+  border-radius: 0 10px 10px 0;
+  border: none;
+  outline: none;
+  background-color: #fff;
+  font-weight: 900;
+  transition: all ease 400ms;
+}
+.Input__section button:hover {
+  background-color: #20a4ef;
+  color: #fff;
+  transition: all ease 400ms;
+}
+.li__parent {
+  background: rgb(145, 212, 248);
+  padding: 10px;
+  overflow: auto;
+  max-height: 300px;
+  height: 300px;
+  justify-content: start;
+  display: flex;
+  flex-direction: column;
+  scrollbar-width: none;
+}
+.li__parent li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  margin-bottom: 5px;
+  background: #b4e2f9;
+  border-radius: 5px;
+  width: max-content;
+  min-width: 820px;
+  max-width: 820px;
+  height: 30px;
+  font-weight: 800;
+  font-size: 1.2rem;
+  position: relative;
+}
+li span {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #f0fbffbc;
+  height: 40px;
+  width: 40px;
+  padding: 2px 10px;
+  justify-content: space-around;
+  border-radius: 5px;
+  align-self: right;
+  flex: 0 0 100px;
+}
+svg:hover {
+  cursor: pointer;
+}
+.trash-icon {
+  position: absolute;
+  right: -8%;
+  cursor: pointer;
+  padding: 1px 10px 3px;
+  transition: all ease 300ms;
+}
+.flag-icon {
+  position: absolute;
+  right: -16%;
+  cursor: pointer;
+  transition: all ease 300ms;
+}
+.alert {
+  position: fixed;
+  left: 0;
+  top: 20px;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  padding: 5px 15px;
+  font-size: 1.2rem;
+  border-radius: 4px;
+}
+::selection {
+  background-color: transparent;
+}
+@media (max-width: 768px) {
+  .li__parent {
+    background: rgb(145, 212, 248);
+    padding: 10px;
+    overflow: auto;
+    max-height: 300px;
+    height: 300px;
+    justify-content: start;
+    display: flex;
+    flex-direction: column;
+    scrollbar-width: none;
+  }
+  .Input__el {
+    width: 70vw;
+    font-size: 1.1rem;
+  }
+  .Input__section button {
+    font-size: 1.1rem;
+  }
+  .li__parent li {
+    min-width: 65vw;
+    font-size: 0.9rem;
+    height: 20px;
+  }
+  li span {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #f0fbffbc;
+    height: 30px;
+    width: 20px;
+    justify-content: space-around;
+    border-radius: 5px;
+    align-self: right;
+    flex: 0 0 100px;
+  }
+  .trash-icon {
+    position: absolute;
+    right: -10%;
+    cursor: pointer;
+    padding: 1px 10px 3px;
+    transition: all ease 300ms;
+  }
+  .flag-icon {
+    position: absolute;
+    right: -19%;
+    cursor: pointer;
+    transition: all ease 300ms;
+  }
+  .alert {
+    position: fixed;
+    left: 0;
+    top: 20px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    padding: 5px 15px;
+    font-size: 0.9rem;
+    border-radius: 4px;
+  }
+}
+@media (max-width: 350px) {
+
+  .li__parent {
+    background: rgb(145, 212, 248);
+    padding: 10px;
+    overflow: auto;
+    max-height: 300px;
+    height: 240px;
+    justify-content: start;
+    display: flex;
+    flex-direction: column;
+    scrollbar-width: none;
+  }
+  .Input__el {
+    width: 50vw;
+    font-size: 0.7rem;
+  }
+  .Input__section button {
+    font-size: 0.7rem;
+  }
+  .li__parent li {
+    min-width: 40vw;
+    font-size: 0.6rem;
+    height: 15px;
+  }
+  li span {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #f0fbffbc;
+    height: 30px;
+    width: 20px;
+    justify-content: space-around;
+    border-radius: 5px;
+    align-self: right;
+    flex: 0 0 100px;
+  }
+  .trash-icon {
+    position: absolute;
+    right: -28%;
+    cursor: pointer;
+    padding: 1px 10px 3px;
+    transition: all ease 300ms;
+  }
+  .flag-icon {
+    position: absolute;
+    right: -55%;
+    cursor: pointer;
+    transition: all ease 300ms;
+  }
+  .alert {
+    position: fixed;
+    left: 0;
+    top: 20px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    padding: 5px 15px;
+    font-size: 0.6rem;
+    border-radius: 4px;
+  }
+}
